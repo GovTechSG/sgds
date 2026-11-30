@@ -19,8 +19,8 @@ importers:
         specifier: ^1.1.0
         version: 1.1.0
       '@govtechsg/sgds-web-component':
-        specifier: 3.32.1
-        version: 3.32.1(@types/react@19.2.14)
+        specifier: 3.33.0
+        version: 3.33.0(@types/react@19.2.14)
       gsap:
         specifier: ^3.13.0
         version: 3.14.2
@@ -577,8 +577,8 @@ packages:
     resolution: {integrity: sha512-McOhb4AdNF8E0nHxkP2hbtyn3FKgzy+4O+s+AYWbsdEOuYp8ULpsIKZEES8ojwrDOgWoXOLXVoYGn2ff24N6yQ==}
     hasBin: true
 
-  '@govtechsg/sgds-web-component@3.32.1':
-    resolution: {integrity: sha512-hgqnAE4K0M46HhxJMOeEf73FhiAb7WzDmqO80yc++ne0gExHzMAdEtj05LZzlebkylIhGKCyGvCzb5CrcTzyrQ==}
+  '@govtechsg/sgds-web-component@3.33.0':
+    resolution: {integrity: sha512-hncmKGACgs+kuL1uQDhMeyJ/lbQhO70u1JKcpuYYiFJe7YRN1aRLvzhA6cAITd1if8FZ0/e8TlMihaCjHGUCPQ==}
     peerDependencies:
       '@lit-labs/ssr': '>=3.0.0'
       '@lit-labs/ssr-react': ^0.3.4
@@ -4485,7 +4485,7 @@ snapshots:
       - supports-color
       - utf-8-validate
 
-  '@govtechsg/sgds-web-component@3.32.1(@types/react@19.2.14)':
+  '@govtechsg/sgds-web-component@3.33.0(@types/react@19.2.14)':
     dependencies:
       '@floating-ui/dom': 1.8.0
       '@lit/context': 1.1.6
