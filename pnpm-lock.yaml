@@ -19,8 +19,8 @@ importers:
         specifier: ^1.1.0
         version: 1.1.0
       '@govtechsg/sgds-web-component':
-        specifier: 3.32.1
-        version: 3.32.1(@types/react@19.2.14)
+        specifier: 3.33.0
+        version: 3.33.0(@types/react@19.2.14)
       gsap:
         specifier: ^3.13.0
         version: 3.14.2
@@ -577,8 +577,8 @@ packages:
     resolution: {integrity: sha512-McOhb4AdNF8E0nHxkP2hbtyn3FKgzy+4O+s+AYWbsdEOuYp8ULpsIKZEES8ojwrDOgWoXOLXVoYGn2ff24N6yQ==}
     hasBin: true
 
-  '@govtechsg/sgds-web-component@3.32.1':
-    resolution: {integrity: sha512-hgqnAE4K0M46HhxJMOeEf73FhiAb7WzDmqO80yc++ne0gExHzMAdEtj05LZzlebkylIhGKCyGvCzb5CrcTzyrQ==}
+  '@govtechsg/sgds-web-component@3.33.0':
+    resolution: {integrity: sha512-hncmKGACgs+kuL1uQDhMeyJ/lbQhO70u1JKcpuYYiFJe7YRN1aRLvzhA6cAITd1if8FZ0/e8TlMihaCjHGUCPQ==}
     peerDependencies:
       '@lit-labs/ssr': '>=3.0.0'
       '@lit-labs/ssr-react': ^0.3.4
@@ -1738,9 +1738,6 @@ packages:
 
   brace-expansion@1.1.21:
     resolution: {integrity: sha512-9zeA+KLZNNzglF2TPKRQEDyx6Yby7daAkuy8MiPzpXPsYDWi/DRM8jmwUDxokQjYqBpv5DgPiwD4h4ZZSy1Ujw==}
-
-  brace-expansion@2.1.1:
-    resolution: {integrity: sha512-WR1cURNjuvBLMZBMbqM0UoE+WAfdUcEV1ccD8PVBVOI+Z3ND4+SZbN8RsfT2bMuG1qwz5RFvPukSZm5fF2D5eA==}
 
   brace-expansion@2.1.7:
     resolution: {integrity: sha512-uZbew1NqdmPDTMJ8ah1y+b+9QEJrfkXFk3RcTQw3X0jW/xRUvFKsg1CfQdSYGdTbXZWExtU3J3ccxtnfw1Fi0g==}
@@ -4485,7 +4482,7 @@ snapshots:
       - supports-color
       - utf-8-validate
 
-  '@govtechsg/sgds-web-component@3.32.1(@types/react@19.2.14)':
+  '@govtechsg/sgds-web-component@3.33.0(@types/react@19.2.14)':
     dependencies:
       '@floating-ui/dom': 1.8.0
       '@lit/context': 1.1.6
@@ -5399,10 +5396,6 @@ snapshots:
       balanced-match: 1.0.2
       concat-map: 0.0.1
     optional: true
-
-  brace-expansion@2.1.1:
-    dependencies:
-      balanced-match: 1.0.2
 
   brace-expansion@2.1.7:
     dependencies:
@@ -6554,7 +6547,7 @@ snapshots:
 
   minimatch@5.1.9:
     dependencies:
-      brace-expansion: 2.1.1
+      brace-expansion: 2.1.7
 
   minimatch@9.0.9:
     dependencies:
