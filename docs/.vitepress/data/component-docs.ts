@@ -15993,7 +15993,7 @@ const componentDocs: Record<string, ComponentDoc> = {
             value: "md",
             markup: `<sgds-textarea label="Comments" size="md"></sgds-textarea>`,
             description:
-              "Use in denser layouts such as filters, toolbars, or compact forms where space is limited.",
+              "Use in denser layouts such as compact forms where space is limited.",
           },
         ],
       },
