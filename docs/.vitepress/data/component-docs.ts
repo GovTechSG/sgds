@@ -4143,6 +4143,29 @@ const componentDocs: Record<string, ComponentDoc> = {
     ],
     configurationDemos: [
       {
+        title: "Size",
+        description:
+          "Checkbox sizes let you match the visual weight of the control to the density of the surrounding layout.",
+        controlLabel: "Checkbox size options",
+        defaultValue: "lg",
+        options: [
+          {
+            label: "Large",
+            value: "lg",
+            markup: `<sgds-checkbox checked size="lg">Email me updates</sgds-checkbox>`,
+            description:
+              "The default size. Use for most form layouts where the control needs standard visual weight.",
+          },
+          {
+            label: "Medium",
+            value: "md",
+            markup: `<sgds-checkbox checked size="md">Email me updates</sgds-checkbox>`,
+            description:
+              "Use in denser layouts such as filters, toolbars, or compact forms where space is limited.",
+          },
+        ],
+      },
+      {
         title: "State",
         description:
           "A checkbox can be unchecked, checked, or indeterminate. Indeterminate is used when a parent represents a mixed selection of its children.",
