@@ -230,7 +230,7 @@ export default defineConfig({
           { text: "Input", link: "/components/input" },
           { text: "Link", link: "/components/link" },
           { text: "Mainnav", link: "/components/mainnav" },
-          { text: "Official Government Banner (Masthead)", link: "/components/official-government-banner" },
+          { text: "Official Government Banner", link: "/components/official-government-banner" },
           { text: "Modal", link: "/components/modal" },
           { text: "Overflow menu", link: "/components/overflow-menu" },
           { text: "Pagination", link: "/components/pagination" },

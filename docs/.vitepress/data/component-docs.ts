@@ -10337,7 +10337,7 @@ const componentDocs: Record<string, ComponentDoc> = {
   },
   "official-government-banner": {
     key: "official-government-banner",
-    title: "Official Government Banner (Masthead)",
+    title: "Official Government Banner",
     tag: "sgds-masthead",
     group: "navigation",
     summary:

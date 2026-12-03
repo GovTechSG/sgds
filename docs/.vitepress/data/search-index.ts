@@ -111,7 +111,7 @@ export const searchIndex: SearchItem[] = [
   { title: "Icon button", category: "Component", url: "/components/icon-button", keywords: ["button", "icon", "action"] },
   { title: "Appnav", category: "Component", url: "/components/appnav", keywords: ["application", "navbar", "navigation", "header", "profile"] },
   { title: "Mainnav", category: "Component", url: "/components/mainnav", keywords: ["navbar", "navigation", "header"] },
-  { title: "Official Government Banner (Masthead)", category: "Component", url: "/components/official-government-banner", keywords: ["header", "top bar", "masthead"] },
+  { title: "Official Government Banner", category: "Component", url: "/components/official-government-banner", keywords: ["header", "top bar", "masthead"] },
   { title: "Overflow menu", category: "Component", url: "/components/overflow-menu", keywords: ["kebab", "more", "menu", "actions"] },
   { title: "Sidebar", category: "Component", url: "/components/sidebar", keywords: ["side bar", "navigation", "layout"] },
   { title: "Sidenav", category: "Component", url: "/components/sidenav", keywords: ["sidebar", "navigation"] },
