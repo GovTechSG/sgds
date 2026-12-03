@@ -4143,6 +4143,29 @@ const componentDocs: Record<string, ComponentDoc> = {
     ],
     configurationDemos: [
       {
+        title: "Size",
+        description:
+          "Checkbox sizes let you match the visual weight of the control to the density of the surrounding layout.",
+        controlLabel: "Checkbox size options",
+        defaultValue: "lg",
+        options: [
+          {
+            label: "Large",
+            value: "lg",
+            markup: `<sgds-checkbox checked size="lg">Email me updates</sgds-checkbox>`,
+            description:
+              "The default size. Use for most form layouts where the control needs standard visual weight.",
+          },
+          {
+            label: "Medium",
+            value: "md",
+            markup: `<sgds-checkbox checked size="md">Email me updates</sgds-checkbox>`,
+            description:
+              "Use in denser layouts such as filters, toolbars, or compact forms where space is limited.",
+          },
+        ],
+      },
+      {
         title: "State",
         description:
           "A checkbox can be unchecked, checked, or indeterminate. Indeterminate is used when a parent represents a mixed selection of its children.",
@@ -4792,6 +4815,37 @@ const componentDocs: Record<string, ComponentDoc> = {
     ],
     configurationDemos: [
       {
+        title: "Size",
+        description:
+          "Combo box sizes let you match the visual weight of the field to the density of the surrounding layout.",
+        controlLabel: "Combo box size options",
+        defaultValue: "lg",
+        options: [
+          {
+            label: "Large",
+            value: "lg",
+            markup: `<sgds-combo-box label="Country" size="lg">
+          <sgds-combo-box-option value="sg">Singapore</sgds-combo-box-option>
+          <sgds-combo-box-option value="my">Malaysia</sgds-combo-box-option>
+          <sgds-combo-box-option value="id">Indonesia</sgds-combo-box-option>
+        </sgds-combo-box>`,
+            description:
+              "The default size. Use for most form layouts where the field needs standard visual weight.",
+          },
+          {
+            label: "Medium",
+            value: "md",
+            markup: `<sgds-combo-box label="Country" size="md">
+          <sgds-combo-box-option value="sg">Singapore</sgds-combo-box-option>
+          <sgds-combo-box-option value="my">Malaysia</sgds-combo-box-option>
+          <sgds-combo-box-option value="id">Indonesia</sgds-combo-box-option>
+        </sgds-combo-box>`,
+            description:
+              "Use in denser layouts such as filters, toolbars, or compact forms where space is limited.",
+          },
+        ],
+      },
+      {
         title: "Hint text",
         description:
           "Add hint text to the combo box to clarify what users are searching for.",
@@ -5227,6 +5281,29 @@ const componentDocs: Record<string, ComponentDoc> = {
       { number: 12, direction: "right", targetSelector: ".portal-anatomy-datepicker", targetShadowSelector: "sgds-datepicker-calendar >>> td[data-day='11']", targetX: "right", targetY: "center", alignBadgeWithCallout: 3 },
     ],
     configurationDemos: [
+      {
+        title: "Size",
+        description:
+          "Datepicker sizes let you match the visual weight of the field to the density of the surrounding layout.",
+        controlLabel: "Datepicker size options",
+        defaultValue: "lg",
+        options: [
+          {
+            label: "Large",
+            value: "lg",
+            markup: `<sgds-datepicker class="portal-demo-datepicker" label="Date of birth" size="lg"></sgds-datepicker>`,
+            description:
+              "The default size. Use for most form layouts where the field needs standard visual weight.",
+          },
+          {
+            label: "Medium",
+            value: "md",
+            markup: `<sgds-datepicker class="portal-demo-datepicker" label="Date of birth" size="md"></sgds-datepicker>`,
+            description:
+              "Use in denser layouts such as filters, toolbars, or compact forms where space is limited.",
+          },
+        ],
+      },
       {
         title: "Hint text",
         description: "Use hint text to clarify the expected date format.",
@@ -9342,6 +9419,29 @@ const componentDocs: Record<string, ComponentDoc> = {
     ],
     configurationDemos: [
       {
+        title: "Size",
+        description:
+          "Input sizes let you match the visual weight of the field to the density of the surrounding layout.",
+        controlLabel: "Input size options",
+        defaultValue: "lg",
+        options: [
+          {
+            label: "Large",
+            value: "lg",
+            markup: `<sgds-input label="Full name" size="lg"></sgds-input>`,
+            description:
+              "The default size. Use for most form layouts where the field needs standard visual weight.",
+          },
+          {
+            label: "Medium",
+            value: "md",
+            markup: `<sgds-input label="Full name" size="md"></sgds-input>`,
+            description:
+              "Use in denser layouts such as filters, toolbars, or compact forms where space is limited.",
+          },
+        ],
+      },
+      {
         title: "Hint text",
         description: "Use hint text to clarify the expected value.",
         controlLabel: "Input hint text options",
@@ -10358,9 +10458,9 @@ const componentDocs: Record<string, ComponentDoc> = {
       },
     ],
   },
-  masthead: {
-    key: "masthead",
-    title: "Masthead",
+  "official-government-banner": {
+    key: "official-government-banner",
+    title: "Official Government Banner",
     tag: "sgds-masthead",
     group: "navigation",
     summary:
@@ -11647,6 +11747,29 @@ const componentDocs: Record<string, ComponentDoc> = {
     ],
     configurationDemos: [
       {
+        title: "Size",
+        description:
+          "Quantity toggle sizes let you match the visual weight of the control to the density of the surrounding layout.",
+        controlLabel: "Quantity toggle size options",
+        defaultValue: "lg",
+        options: [
+          {
+            label: "Large",
+            value: "lg",
+            markup: `<sgds-quantity-toggle value="2" min="0" max="5" size="lg"></sgds-quantity-toggle>`,
+            description:
+              "The default size. Use for most form layouts where the control needs standard visual weight.",
+          },
+          {
+            label: "Medium",
+            value: "md",
+            markup: `<sgds-quantity-toggle value="2" min="0" max="5" size="md"></sgds-quantity-toggle>`,
+            description:
+              "Use in denser layouts such as filters, toolbars, or compact forms where space is limited.",
+          },
+        ],
+      },
+      {
         title: "Range",
         description:
           "Use the `min` and `max` attributes to constrain the value within an allowed range.",
@@ -11934,6 +12057,37 @@ const componentDocs: Record<string, ComponentDoc> = {
     ],
     configurationDemos: [
       {
+        title: "Size",
+        description:
+          "Radio sizes let you match the visual weight of the control to the density of the surrounding layout.",
+        controlLabel: "Radio size options",
+        defaultValue: "lg",
+        options: [
+          {
+            label: "Large",
+            value: "lg",
+            markup: `<sgds-radio-group label="Notification frequency" value="weekly" size="lg">
+          <sgds-radio value="daily">Daily</sgds-radio>
+          <sgds-radio value="weekly">Weekly</sgds-radio>
+          <sgds-radio value="monthly">Monthly</sgds-radio>
+        </sgds-radio-group>`,
+            description:
+              "The default size. Use for most form layouts where the control needs standard visual weight.",
+          },
+          {
+            label: "Medium",
+            value: "md",
+            markup: `<sgds-radio-group label="Notification frequency" value="weekly" size="md">
+          <sgds-radio value="daily">Daily</sgds-radio>
+          <sgds-radio value="weekly">Weekly</sgds-radio>
+          <sgds-radio value="monthly">Monthly</sgds-radio>
+        </sgds-radio-group>`,
+            description:
+              "Use in denser layouts such as filters, toolbars, or compact forms where space is limited.",
+          },
+        ],
+      },
+      {
         title: "Hint text",
         description: "Add hint text to a radio group to explain the choice.",
         controlLabel: "Radio hint text options",
@@ -12195,6 +12349,37 @@ const componentDocs: Record<string, ComponentDoc> = {
       },
     ],
     configurationDemos: [
+      {
+        title: "Size",
+        description:
+          "Select sizes let you match the visual weight of the field to the density of the surrounding layout.",
+        controlLabel: "Select size options",
+        defaultValue: "lg",
+        options: [
+          {
+            label: "Large",
+            value: "lg",
+            markup: `<sgds-select label="Country" size="lg">
+          <sgds-select-option value="sg">Singapore</sgds-select-option>
+          <sgds-select-option value="my">Malaysia</sgds-select-option>
+          <sgds-select-option value="id">Indonesia</sgds-select-option>
+        </sgds-select>`,
+            description:
+              "The default size. Use for most form layouts where the field needs standard visual weight.",
+          },
+          {
+            label: "Medium",
+            value: "md",
+            markup: `<sgds-select label="Country" size="md">
+          <sgds-select-option value="sg">Singapore</sgds-select-option>
+          <sgds-select-option value="my">Malaysia</sgds-select-option>
+          <sgds-select-option value="id">Indonesia</sgds-select-option>
+        </sgds-select>`,
+            description:
+              "Use in denser layouts such as filters, toolbars, or compact forms where space is limited.",
+          },
+        ],
+      },
       {
         title: "Hint text",
         description: "Use hint text to clarify the choice.",
@@ -18961,7 +19146,7 @@ const buildAntiPatternMarkup = (doc: ComponentDoc): string => {
     case "link":
       return `<sgds-link><a href="#">Click here</a></sgds-link>`;
     case "mainnav":
-    case "masthead":
+    case "official-government-banner":
     case "modal":
       return buildRepeatedMarkup(primaryMarkup);
     case "pagination":

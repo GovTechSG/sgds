@@ -1,4 +1,31 @@
 {
+  "table": [
+    {
+      "Date": "25 Nov 2026",
+      "Version": "v3.32.1",
+      "Description": "Table cells not adhereing to height in firefox cell in <a class=\"updates-source-link\" href=\"https://github.com/GovTechSG/sgds-web-component/pull/953\" target=\"_blank\" rel=\"noopener noreferrer\">#953</a>."
+    },
+    {
+      "Date": "20 Nov 2026",
+      "Version": "v3.32.0",
+      "Description": "Misalignment when large contents pass in in <a class=\"updates-source-link\" href=\"https://github.com/GovTechSG/sgds-web-component/pull/923\" target=\"_blank\" rel=\"noopener noreferrer\">#923</a>."
+    },
+    {
+      "Date": "14 Oct 2026",
+      "Version": "v3.30.0",
+      "Description": "Deprecate headerPosition, rowHeader, columnHeader, tableData prop in <a class=\"updates-source-link\" href=\"https://github.com/GovTechSG/sgds-web-component/pull/877\" target=\"_blank\" rel=\"noopener noreferrer\">#877</a>."
+    },
+    {
+      "Date": "23 Jun 2026",
+      "Version": "v3.22.0",
+      "Description": "Resolve aria-required-children violation on role=&quot;table&quot; in <a class=\"updates-source-link\" href=\"https://github.com/GovTechSG/sgds-web-component/pull/709\" target=\"_blank\" rel=\"noopener noreferrer\">#709</a>."
+    },
+    {
+      "Date": "19 May 2026",
+      "Version": "v3.19.1",
+      "Description": "Sgds-table prop not reflected, causing layout not to work in <a class=\"updates-source-link\" href=\"https://github.com/GovTechSG/sgds-web-component/pull/670\" target=\"_blank\" rel=\"noopener noreferrer\">#670</a>."
+    }
+  ],
   "button": [
     {
       "Date": "20 Nov 2026",
@@ -105,33 +132,6 @@
       "Date": "17 Sept 2026",
       "Version": "v3.28.0",
       "Description": "New sgds-appnav, sgds-mainnav-profile, sgds-appnav-profile subcomponents, new readonly prop for DropdownItem in <a class=\"updates-source-link\" href=\"https://github.com/GovTechSG/sgds-web-component/pull/800\" target=\"_blank\" rel=\"noopener noreferrer\">#800</a>."
-    }
-  ],
-  "table": [
-    {
-      "Date": "20 Nov 2026",
-      "Version": "v3.32.0",
-      "Description": "Misalignment when large contents pass in in <a class=\"updates-source-link\" href=\"https://github.com/GovTechSG/sgds-web-component/pull/923\" target=\"_blank\" rel=\"noopener noreferrer\">#923</a>."
-    },
-    {
-      "Date": "14 Oct 2026",
-      "Version": "v3.30.0",
-      "Description": "Deprecate headerPosition, rowHeader, columnHeader, tableData prop in <a class=\"updates-source-link\" href=\"https://github.com/GovTechSG/sgds-web-component/pull/877\" target=\"_blank\" rel=\"noopener noreferrer\">#877</a>."
-    },
-    {
-      "Date": "23 Jun 2026",
-      "Version": "v3.22.0",
-      "Description": "Resolve aria-required-children violation on role=&quot;table&quot; in <a class=\"updates-source-link\" href=\"https://github.com/GovTechSG/sgds-web-component/pull/709\" target=\"_blank\" rel=\"noopener noreferrer\">#709</a>."
-    },
-    {
-      "Date": "19 May 2026",
-      "Version": "v3.19.1",
-      "Description": "Sgds-table prop not reflected, causing layout not to work in <a class=\"updates-source-link\" href=\"https://github.com/GovTechSG/sgds-web-component/pull/670\" target=\"_blank\" rel=\"noopener noreferrer\">#670</a>."
-    },
-    {
-      "Date": "13 May 2026",
-      "Version": "v3.19.0",
-      "Description": "Update table and textarea styling in <a class=\"updates-source-link\" href=\"https://github.com/GovTechSG/sgds-web-component/pull/651\" target=\"_blank\" rel=\"noopener noreferrer\">#651</a>."
     }
   ],
   "input": [
@@ -626,11 +626,6 @@
       "Date": "17 Apr 2026",
       "Version": "v3.17.0",
       "Description": "Remove width to apply min-width in <a class=\"updates-source-link\" href=\"https://github.com/GovTechSG/sgds-web-component/pull/602\" target=\"_blank\" rel=\"noopener noreferrer\">#602</a>."
-    },
-    {
-      "Date": "13 Aug 2025",
-      "Version": "v3.2.0",
-      "Description": "Missing gap between title and body in <a class=\"updates-source-link\" href=\"https://github.com/GovTechSG/sgds-web-component/pull/277\" target=\"_blank\" rel=\"noopener noreferrer\">#277</a>."
     }
   ],
   "modal": [
@@ -755,7 +750,7 @@
       "Description": "Hide input caret and update cursor in <a class=\"updates-source-link\" href=\"https://github.com/GovTechSG/sgds-web-component/pull/614\" target=\"_blank\" rel=\"noopener noreferrer\">#614</a>."
     }
   ],
-  "masthead": [
+  "official-government-banner": [
     {
       "Date": "05 Aug 2026",
       "Version": "v3.26.0",
@@ -792,16 +787,6 @@
       "Date": "08 Jun 2026",
       "Version": "v3.21.0",
       "Description": "Oobee testing support, new ariaLabel for Icon in <a class=\"updates-source-link\" href=\"https://github.com/GovTechSG/sgds-web-component/pull/687\" target=\"_blank\" rel=\"noopener noreferrer\">#687</a>."
-    },
-    {
-      "Date": "29 Aug 2025",
-      "Version": "v3.3.0",
-      "Description": "Styling update to align icon and text at top instead of center in <a class=\"updates-source-link\" href=\"https://github.com/GovTechSG/sgds-web-component/pull/311\" target=\"_blank\" rel=\"noopener noreferrer\">#311</a>."
-    },
-    {
-      "Date": "29 Aug 2025",
-      "Version": "v3.3.0",
-      "Description": "New trailing icon slot, action slot and unmask password action feature when `type=password` in <a class=\"updates-source-link\" href=\"https://github.com/GovTechSG/sgds-web-component/pull/299\" target=\"_blank\" rel=\"noopener noreferrer\">#299</a>."
     }
   ],
   "drawer": [
@@ -846,16 +831,6 @@
       "Date": "18 Dec 2025",
       "Version": "v3.6.0",
       "Description": "Underline motion, icon size to link mappings, external link icon size handling, new disabled and active prop in <a class=\"updates-source-link\" href=\"https://github.com/GovTechSG/sgds-web-component/pull/492\" target=\"_blank\" rel=\"noopener noreferrer\">#492</a>."
-    },
-    {
-      "Date": "29 Aug 2025",
-      "Version": "v3.3.0",
-      "Description": "New xs `size` and neutral `variant` for link component in <a class=\"updates-source-link\" href=\"https://github.com/GovTechSG/sgds-web-component/pull/339\" target=\"_blank\" rel=\"noopener noreferrer\">#339</a>."
-    },
-    {
-      "Date": "13 Aug 2025",
-      "Version": "v3.2.0",
-      "Description": "Stretched link prop not working when slotting in sgds-link in <a class=\"updates-source-link\" href=\"https://github.com/GovTechSG/sgds-web-component/pull/273\" target=\"_blank\" rel=\"noopener noreferrer\">#273</a>."
     }
   ],
   "stepper": [
