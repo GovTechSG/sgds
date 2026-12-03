@@ -11624,6 +11624,29 @@ const componentDocs: Record<string, ComponentDoc> = {
     ],
     configurationDemos: [
       {
+        title: "Size",
+        description:
+          "Quantity toggle sizes let you match the visual weight of the control to the density of the surrounding layout.",
+        controlLabel: "Quantity toggle size options",
+        defaultValue: "lg",
+        options: [
+          {
+            label: "Large",
+            value: "lg",
+            markup: `<sgds-quantity-toggle value="2" min="0" max="5" size="lg"></sgds-quantity-toggle>`,
+            description:
+              "The default size. Use for most form layouts where the control needs standard visual weight.",
+          },
+          {
+            label: "Medium",
+            value: "md",
+            markup: `<sgds-quantity-toggle value="2" min="0" max="5" size="md"></sgds-quantity-toggle>`,
+            description:
+              "Use in denser layouts such as filters, toolbars, or compact forms where space is limited.",
+          },
+        ],
+      },
+      {
         title: "Range",
         description:
           "Use the `min` and `max` attributes to constrain the value within an allowed range.",
