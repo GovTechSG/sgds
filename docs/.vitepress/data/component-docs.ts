@@ -6898,6 +6898,29 @@ const componentDocs: Record<string, ComponentDoc> = {
     ],
     configurationDemos: [
       {
+        title: "Size",
+        description:
+          "File upload sizes let you match the visual weight of the field to the density of the surrounding layout.",
+        controlLabel: "File upload size options",
+        defaultValue: "lg",
+        options: [
+          {
+            label: "Large",
+            value: "lg",
+            markup: `<sgds-file-upload label="Upload documents" hintText="PDF, JPG, or PNG. Max 5 MB per file." size="lg" ariaLabel="Choose file">Choose file</sgds-file-upload>`,
+            description:
+              "The default size. Use for most form layouts where the field needs standard visual weight.",
+          },
+          {
+            label: "Medium",
+            value: "md",
+            markup: `<sgds-file-upload label="Upload documents" hintText="PDF, JPG, or PNG. Max 5 MB per file." size="md" ariaLabel="Choose file">Choose file</sgds-file-upload>`,
+            description:
+              "Use in denser layouts such as filters, toolbars, or compact forms where space is limited.",
+          },
+        ],
+      },
+      {
         title: "Variant",
         description:
           "File upload supports a default button-style picker and a drag-and-drop surface.",
