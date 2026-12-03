@@ -508,7 +508,7 @@ export const designTabs: GetStartedDesignTab[] = [
           headingLevel: "h4",
           description: "All .gov.sg digital services must adopt the Official Government Banner and Global Footer.",
           descriptionHtml:
-            'All .gov.sg digital services must adopt the <a href="/components/masthead">Official Government Banner</a> and <a href="/components/footer">Global Footer</a>.',
+            'All .gov.sg digital services must adopt the <a href="/components/official-government-banner">Official Government Banner</a> and <a href="/components/footer">Global Footer</a>.',
         },
         ...sharedDesignSections,
       ],
