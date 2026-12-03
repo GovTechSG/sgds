@@ -9373,6 +9373,29 @@ const componentDocs: Record<string, ComponentDoc> = {
     ],
     configurationDemos: [
       {
+        title: "Size",
+        description:
+          "Input sizes let you match the visual weight of the field to the density of the surrounding layout.",
+        controlLabel: "Input size options",
+        defaultValue: "lg",
+        options: [
+          {
+            label: "Large",
+            value: "lg",
+            markup: `<sgds-input label="Full name" size="lg"></sgds-input>`,
+            description:
+              "The default size. Use for most form layouts where the field needs standard visual weight.",
+          },
+          {
+            label: "Medium",
+            value: "md",
+            markup: `<sgds-input label="Full name" size="md"></sgds-input>`,
+            description:
+              "Use in denser layouts such as filters, toolbars, or compact forms where space is limited.",
+          },
+        ],
+      },
+      {
         title: "Hint text",
         description: "Use hint text to clarify the expected value.",
         controlLabel: "Input hint text options",
