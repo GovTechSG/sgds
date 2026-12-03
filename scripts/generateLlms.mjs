@@ -40,6 +40,11 @@ for (const [key, summary] of Object.entries(componentDocSummaries).sort(([a], [b
 
   // Header
   parts.push(`# ${doc.tag}`);
+  // Add alias when the doc title differs significantly from the tag name
+  const tagName = doc.tag.replace(/^sgds-/, "").replaceAll("-", " ");
+  if (!tagName.includes(doc.title.toLowerCase()) && !doc.title.toLowerCase().includes(tagName.split(" ")[0])) {
+    parts.push(`> Also known as: ${doc.title}`);
+  }
   parts.push("");
   parts.push(doc.summary);
 
@@ -142,8 +147,8 @@ for (const [key, summary] of Object.entries(componentDocSummaries).sort(([a], [b
   const fileName = `${key}.md`;
   fs.writeFileSync(path.join(outputDir, fileName), parts.join("\n") + "\n");
 
-  // Index entry
-  const shortSummary = (summary || "").split(".")[0];
+  // Index entry — split on sentence-ending period (not periods inside domain names like .gov.sg)
+  const shortSummary = (summary || "").match(/^(.+?[^.]\.)(?:\s|$)/)?.[1] || summary;
   indexEntries.push(`- [${doc.tag}](/llms/${fileName}): ${shortSummary}`);
 
   console.log(`  Generated llms/${fileName}`);
