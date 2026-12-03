@@ -5282,6 +5282,29 @@ const componentDocs: Record<string, ComponentDoc> = {
     ],
     configurationDemos: [
       {
+        title: "Size",
+        description:
+          "Datepicker sizes let you match the visual weight of the field to the density of the surrounding layout.",
+        controlLabel: "Datepicker size options",
+        defaultValue: "lg",
+        options: [
+          {
+            label: "Large",
+            value: "lg",
+            markup: `<sgds-datepicker class="portal-demo-datepicker" label="Date of birth" size="lg"></sgds-datepicker>`,
+            description:
+              "The default size. Use for most form layouts where the field needs standard visual weight.",
+          },
+          {
+            label: "Medium",
+            value: "md",
+            markup: `<sgds-datepicker class="portal-demo-datepicker" label="Date of birth" size="md"></sgds-datepicker>`,
+            description:
+              "Use in denser layouts such as filters, toolbars, or compact forms where space is limited.",
+          },
+        ],
+      },
+      {
         title: "Hint text",
         description: "Use hint text to clarify the expected date format.",
         controlLabel: "Datepicker hint text options",
