@@ -11911,6 +11911,37 @@ const componentDocs: Record<string, ComponentDoc> = {
     ],
     configurationDemos: [
       {
+        title: "Size",
+        description:
+          "Radio sizes let you match the visual weight of the control to the density of the surrounding layout.",
+        controlLabel: "Radio size options",
+        defaultValue: "lg",
+        options: [
+          {
+            label: "Large",
+            value: "lg",
+            markup: `<sgds-radio-group label="Notification frequency" value="weekly" size="lg">
+          <sgds-radio value="daily">Daily</sgds-radio>
+          <sgds-radio value="weekly">Weekly</sgds-radio>
+          <sgds-radio value="monthly">Monthly</sgds-radio>
+        </sgds-radio-group>`,
+            description:
+              "The default size. Use for most form layouts where the control needs standard visual weight.",
+          },
+          {
+            label: "Medium",
+            value: "md",
+            markup: `<sgds-radio-group label="Notification frequency" value="weekly" size="md">
+          <sgds-radio value="daily">Daily</sgds-radio>
+          <sgds-radio value="weekly">Weekly</sgds-radio>
+          <sgds-radio value="monthly">Monthly</sgds-radio>
+        </sgds-radio-group>`,
+            description:
+              "Use in denser layouts such as filters, toolbars, or compact forms where space is limited.",
+          },
+        ],
+      },
+      {
         title: "Hint text",
         description: "Add hint text to a radio group to explain the choice.",
         controlLabel: "Radio hint text options",
