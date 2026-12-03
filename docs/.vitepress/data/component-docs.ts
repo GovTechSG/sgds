@@ -4792,6 +4792,37 @@ const componentDocs: Record<string, ComponentDoc> = {
     ],
     configurationDemos: [
       {
+        title: "Size",
+        description:
+          "Combo box sizes let you match the visual weight of the field to the density of the surrounding layout.",
+        controlLabel: "Combo box size options",
+        defaultValue: "lg",
+        options: [
+          {
+            label: "Large",
+            value: "lg",
+            markup: `<sgds-combo-box label="Country" size="lg">
+          <sgds-combo-box-option value="sg">Singapore</sgds-combo-box-option>
+          <sgds-combo-box-option value="my">Malaysia</sgds-combo-box-option>
+          <sgds-combo-box-option value="id">Indonesia</sgds-combo-box-option>
+        </sgds-combo-box>`,
+            description:
+              "The default size. Use for most form layouts where the field needs standard visual weight.",
+          },
+          {
+            label: "Medium",
+            value: "md",
+            markup: `<sgds-combo-box label="Country" size="md">
+          <sgds-combo-box-option value="sg">Singapore</sgds-combo-box-option>
+          <sgds-combo-box-option value="my">Malaysia</sgds-combo-box-option>
+          <sgds-combo-box-option value="id">Indonesia</sgds-combo-box-option>
+        </sgds-combo-box>`,
+            description:
+              "Use in denser layouts such as filters, toolbars, or compact forms where space is limited.",
+          },
+        ],
+      },
+      {
         title: "Hint text",
         description:
           "Add hint text to the combo box to clarify what users are searching for.",
