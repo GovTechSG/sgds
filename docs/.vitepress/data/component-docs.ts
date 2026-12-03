@@ -10335,9 +10335,9 @@ const componentDocs: Record<string, ComponentDoc> = {
       },
     ],
   },
-  masthead: {
-    key: "masthead",
-    title: "Masthead",
+  "official-government-banner": {
+    key: "official-government-banner",
+    title: "Official Government Banner (Masthead)",
     tag: "sgds-masthead",
     group: "navigation",
     summary:
@@ -18938,7 +18938,7 @@ const buildAntiPatternMarkup = (doc: ComponentDoc): string => {
     case "link":
       return `<sgds-link><a href="#">Click here</a></sgds-link>`;
     case "mainnav":
-    case "masthead":
+    case "official-government-banner":
     case "modal":
       return buildRepeatedMarkup(primaryMarkup);
     case "pagination":
