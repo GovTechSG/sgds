@@ -15975,6 +15975,29 @@ const componentDocs: Record<string, ComponentDoc> = {
     ],
     configurationDemos: [
       {
+        title: "Size",
+        description:
+          "Textarea sizes let you match the visual weight of the field to the density of the surrounding layout.",
+        controlLabel: "Textarea size options",
+        defaultValue: "lg",
+        options: [
+          {
+            label: "Large",
+            value: "lg",
+            markup: `<sgds-textarea label="Comments" size="lg"></sgds-textarea>`,
+            description:
+              "The default size. Use for most form layouts where the field needs standard visual weight.",
+          },
+          {
+            label: "Medium",
+            value: "md",
+            markup: `<sgds-textarea label="Comments" size="md"></sgds-textarea>`,
+            description:
+              "Use in denser layouts such as filters, toolbars, or compact forms where space is limited.",
+          },
+        ],
+      },
+      {
         title: "Hint text",
         description: "Use hint text to clarify expectations for the response.",
         controlLabel: "Textarea hint text options",
