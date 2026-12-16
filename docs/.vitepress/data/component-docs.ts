@@ -17493,6 +17493,97 @@ const componentDocs: Record<string, ComponentDoc> = {
 
 
   // --- AUTO-GENERATED STUBS BELOW ---
+  "status-dot": {
+    key: "status-dot",
+    title: "Status dot",
+    tag: "sgds-status-dot",
+    group: "data display" as ComponentGroup,
+    summary: "Status dot component.",
+    purposeCards: [
+      {
+        title: "TODO: Purpose 1",
+        description: "Describe the primary use case for status dot.",
+      },
+      {
+        title: "TODO: Purpose 2",
+        description: "Describe a secondary use case for status dot.",
+      },
+      {
+        title: "TODO: Purpose 3",
+        description: "Describe a third use case for status dot.",
+      },
+    ],
+    anatomyMarkup: `<sgds-status-dot></sgds-status-dot>`,
+    anatomyParts: [
+      { title: "Container" },
+      // TODO: Add anatomy parts
+    ],
+    demos: [
+      {
+        ...demo(
+          "Default",
+          "Basic status dot usage.",
+          `<sgds-status-dot></sgds-status-dot>`,
+        ),
+      },
+    ],
+    usage: {
+      guidance: [
+        {
+          title: "When to use",
+          tone: "do" as const,
+          items: [
+            "TODO: Add guidance on when to use status dot.",
+          ],
+        },
+        {
+          title: "When not to use",
+          tone: "dont" as const,
+          items: [
+            "TODO: Add guidance on when not to use status dot.",
+          ],
+        },
+      ],
+      bestPractices: [
+        {
+          title: "TODO: Best practice",
+          description: "Describe a recommended pattern for status dot.",
+          tone: "do" as const,
+          markup: `<sgds-status-dot></sgds-status-dot>`,
+        },
+        {
+          title: "TODO: Anti-pattern",
+          description: "Describe a pattern to avoid with status dot.",
+          tone: "dont" as const,
+          markup: `<sgds-status-dot></sgds-status-dot>`,
+        },
+      ],
+    },
+    accessibility: {
+      sections: [
+        {
+          title: "Built-in accessibility",
+          description: [
+            "TODO: Describe the built-in accessibility features of status dot.",
+          ],
+          items: [
+            "TODO: Add accessibility guidance.",
+          ],
+        },
+      ],
+      keyboardInteractions: [
+        {
+          key: "Tab",
+          description: "TODO: Describe Tab behaviour.",
+        },
+        {
+          key: "Enter",
+          description: "TODO: Describe Enter behaviour.",
+        },
+      ],
+    },
+    // updates: omitted — auto-populated from GitHub releases via buildResolvedUpdates()
+  },
   appnav: {
     key: "appnav",
     title: "Appnav",
