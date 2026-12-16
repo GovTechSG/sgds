@@ -67,6 +67,7 @@ const specialAliases = {
   tooltip: ["tooltip"],
   "appnav": ["appnav", "appnav-profile", "appnav profile"],
   "data-table": ["data-table", "data table"],
+  "otp-input": ["otp-input", "otp input"],
 };
 
 const scopeToKey = {
@@ -137,6 +138,8 @@ const scopeToKey = {
   "mainnav-profile": "mainnav",
   "data-table": "data-table",
   datatable: "data-table",
+  "otp-input": "otp-input",
+  otpinput: "otp-input",
 };
 
 // --- Helpers ---
