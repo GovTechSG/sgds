@@ -17493,6 +17493,97 @@ const componentDocs: Record<string, ComponentDoc> = {
 
 
   // --- AUTO-GENERATED STUBS BELOW ---
+  "otp-input": {
+    key: "otp-input",
+    title: "Otp input",
+    tag: "sgds-otp-input",
+    group: "data display" as ComponentGroup,
+    summary: "Otp input component.",
+    purposeCards: [
+      {
+        title: "TODO: Purpose 1",
+        description: "Describe the primary use case for otp input.",
+      },
+      {
+        title: "TODO: Purpose 2",
+        description: "Describe a secondary use case for otp input.",
+      },
+      {
+        title: "TODO: Purpose 3",
+        description: "Describe a third use case for otp input.",
+      },
+    ],
+    anatomyMarkup: `<sgds-otp-input></sgds-otp-input>`,
+    anatomyParts: [
+      { title: "Container" },
+      // TODO: Add anatomy parts
+    ],
+    demos: [
+      {
+        ...demo(
+          "Default",
+          "Basic otp input usage.",
+          `<sgds-otp-input></sgds-otp-input>`,
+        ),
+      },
+    ],
+    usage: {
+      guidance: [
+        {
+          title: "When to use",
+          tone: "do" as const,
+          items: [
+            "TODO: Add guidance on when to use otp input.",
+          ],
+        },
+        {
+          title: "When not to use",
+          tone: "dont" as const,
+          items: [
+            "TODO: Add guidance on when not to use otp input.",
+          ],
+        },
+      ],
+      bestPractices: [
+        {
+          title: "TODO: Best practice",
+          description: "Describe a recommended pattern for otp input.",
+          tone: "do" as const,
+          markup: `<sgds-otp-input></sgds-otp-input>`,
+        },
+        {
+          title: "TODO: Anti-pattern",
+          description: "Describe a pattern to avoid with otp input.",
+          tone: "dont" as const,
+          markup: `<sgds-otp-input></sgds-otp-input>`,
+        },
+      ],
+    },
+    accessibility: {
+      sections: [
+        {
+          title: "Built-in accessibility",
+          description: [
+            "TODO: Describe the built-in accessibility features of otp input.",
+          ],
+          items: [
+            "TODO: Add accessibility guidance.",
+          ],
+        },
+      ],
+      keyboardInteractions: [
+        {
+          key: "Tab",
+          description: "TODO: Describe Tab behaviour.",
+        },
+        {
+          key: "Enter",
+          description: "TODO: Describe Enter behaviour.",
+        },
+      ],
+    },
+    // updates: omitted — auto-populated from GitHub releases via buildResolvedUpdates()
+  },
   appnav: {
     key: "appnav",
     title: "Appnav",
