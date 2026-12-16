@@ -53,6 +53,7 @@ export const specialAliases: Record<string, string[]> = {
   tooltip: ["tooltip"],
   "appnav": ["appnav", "appnav-profile", "appnav profile"],
   "data-table": ["data-table", "data table", "data-table-row", "data table row", "data-table-cell", "data table cell", "data-table-head", "data table head"],
+  "status-dot": ["status-dot", "status dot"],
 };
 
 /**
@@ -133,4 +134,6 @@ export const scopeToKey: Record<string, string> = {
   datatablecell: "data-table",
   "data-table-head": "data-table",
   datatablehead: "data-table",
+  "status-dot": "status-dot",
+  statusdot: "status-dot",
 };
