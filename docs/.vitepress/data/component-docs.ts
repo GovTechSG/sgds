@@ -17493,6 +17493,97 @@ const componentDocs: Record<string, ComponentDoc> = {
 
 
   // --- AUTO-GENERATED STUBS BELOW ---
+  "avatar": {
+    key: "avatar",
+    title: "Avatar",
+    tag: "sgds-avatar",
+    group: "data display" as ComponentGroup,
+    summary: "Avatar component.",
+    purposeCards: [
+      {
+        title: "TODO: Purpose 1",
+        description: "Describe the primary use case for avatar.",
+      },
+      {
+        title: "TODO: Purpose 2",
+        description: "Describe a secondary use case for avatar.",
+      },
+      {
+        title: "TODO: Purpose 3",
+        description: "Describe a third use case for avatar.",
+      },
+    ],
+    anatomyMarkup: `<sgds-avatar></sgds-avatar>`,
+    anatomyParts: [
+      { title: "Container" },
+      // TODO: Add anatomy parts
+    ],
+    demos: [
+      {
+        ...demo(
+          "Default",
+          "Basic avatar usage.",
+          `<sgds-avatar></sgds-avatar>`,
+        ),
+      },
+    ],
+    usage: {
+      guidance: [
+        {
+          title: "When to use",
+          tone: "do" as const,
+          items: [
+            "TODO: Add guidance on when to use avatar.",
+          ],
+        },
+        {
+          title: "When not to use",
+          tone: "dont" as const,
+          items: [
+            "TODO: Add guidance on when not to use avatar.",
+          ],
+        },
+      ],
+      bestPractices: [
+        {
+          title: "TODO: Best practice",
+          description: "Describe a recommended pattern for avatar.",
+          tone: "do" as const,
+          markup: `<sgds-avatar></sgds-avatar>`,
+        },
+        {
+          title: "TODO: Anti-pattern",
+          description: "Describe a pattern to avoid with avatar.",
+          tone: "dont" as const,
+          markup: `<sgds-avatar></sgds-avatar>`,
+        },
+      ],
+    },
+    accessibility: {
+      sections: [
+        {
+          title: "Built-in accessibility",
+          description: [
+            "TODO: Describe the built-in accessibility features of avatar.",
+          ],
+          items: [
+            "TODO: Add accessibility guidance.",
+          ],
+        },
+      ],
+      keyboardInteractions: [
+        {
+          key: "Tab",
+          description: "TODO: Describe Tab behaviour.",
+        },
+        {
+          key: "Enter",
+          description: "TODO: Describe Enter behaviour.",
+        },
+      ],
+    },
+    // updates: omitted — auto-populated from GitHub releases via buildResolvedUpdates()
+  },
   appnav: {
     key: "appnav",
     title: "Appnav",
